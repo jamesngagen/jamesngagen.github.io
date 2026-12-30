@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jamesngagen.github.io/sitemap.xml
